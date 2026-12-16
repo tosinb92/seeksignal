@@ -33,6 +33,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "SeekSignal",
+          url: "https://seek-signal.com",
+          description: "AI visibility intelligence for businesses: website readiness audits, buyer-question visibility tracking, competitor comparison and practical recommendations."
+        }) }} />
         <PageViewTracker />
         {children}
       </body>
