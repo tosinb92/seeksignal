@@ -69,6 +69,7 @@ export default function Home() {
         <nav className="mainNav">
           <a href="#platform">Product</a>
           <a href="#intelligence">Solutions</a>
+          <a href="/chatgpt-business-profile">ChatGPT profile</a>
           <a href="#methodology">How it works</a>
           <a href="#scan">Free audit</a>
           <a href="#pricing">Pricing</a>
@@ -104,6 +105,14 @@ export default function Home() {
           <span>Built for the AI discovery shift</span>
           <div><b>ChatGPT</b><b>Gemini</b><b>Perplexity</b><b>Claude</b><b>Search</b></div>
         </div>
+      </section>
+
+      <section className="conversionBand shell">
+        <div>
+          <span>CHATGPT BUSINESS PROFILE</span>
+          <h2>Make your business information easier to verify, understand and discover.</h2>
+        </div>
+        <a href="/chatgpt-business-profile">Open the readiness guide →</a>
       </section>
 
       <section className="uspBand">
