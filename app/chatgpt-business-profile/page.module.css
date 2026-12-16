@@ -1,0 +1,30 @@
+.page{padding-bottom:32px}
+.topbar{position:relative}
+.nav{gap:22px}
+.hero{padding-top:92px;padding-bottom:62px;max-width:980px;text-align:left}
+.eyebrow,.kicker{color:#c4f873;font-size:10px;font-weight:800;letter-spacing:1.35px;text-transform:uppercase}
+.hero h1{max-width:900px;margin:20px 0 18px;font-size:clamp(46px,7vw,78px);line-height:.98;letter-spacing:-4.5px}
+.hero h1 em{color:#c4f873;font-family:Georgia,serif;font-weight:400}
+.lede{max-width:760px;color:#a2aaa4;font-size:18px;line-height:1.7}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;padding:14px 18px;border-radius:10px;font-size:12px;font-weight:800}
+.primary{background:#c4f873;color:#10150d}
+.secondary{border:1px solid rgba(255,255,255,.16);color:#dce3dc}
+.note{max-width:760px;margin-top:18px;color:#737d76;font-size:12px;line-height:1.65}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-bottom:68px}
+.card{padding:26px;border:1px solid rgba(255,255,255,.08);border-radius:18px;background:linear-gradient(155deg,rgba(255,255,255,.035),rgba(255,255,255,.012))}
+.card h2{margin:13px 0;font-size:25px;letter-spacing:-.8px}
+.card p,.card li{color:#a1aaa3;font-size:13px;line-height:1.75}
+.card ol,.card ul{padding-left:20px}
+.card li+li{margin-top:8px}
+.card code{padding:2px 5px;border-radius:5px;background:rgba(196,248,115,.1);color:#d7f7b5;font-size:12px}
+.inlineLink{display:inline-block;margin-top:9px;color:#c4f873;font-size:13px;font-weight:800}
+.truth{display:flex;justify-content:space-between;align-items:center;gap:28px;margin-bottom:72px;padding:32px;border-radius:20px;background:linear-gradient(120deg,rgba(196,248,115,.12),rgba(255,255,255,.035));border:1px solid rgba(196,248,115,.18)}
+.truth h2{max-width:680px;margin:12px 0;font-size:clamp(26px,4vw,42px);line-height:1.06;letter-spacing:-1.8px}
+.truth p{max-width:720px;color:#a1aaa3;font-size:13px;line-height:1.7}
+.faq{padding-bottom:45px}
+.faq details{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.faq summary{cursor:pointer;font-size:15px;font-weight:700}
+.faq details p{max-width:760px;color:#929b94;font-size:13px;line-height:1.7}
+.footer{padding-top:25px;padding-bottom:10px}
+@media(max-width:800px){.hero{padding-top:60px}.hero h1{letter-spacing:-2.7px}.grid{grid-template-columns:1fr}.truth{display:block;padding:24px}.truth .primary{margin-top:12px}.nav{display:none}}
