@@ -70,6 +70,7 @@ export default function Home() {
           <a href="#platform">Product</a>
           <a href="#intelligence">Solutions</a>
           <a href="/chatgpt-business-profile">ChatGPT profile</a>
+          <a href="/insights">Buyer guides</a>
           <a href="#methodology">How it works</a>
           <a href="#scan">Free audit</a>
           <a href="#pricing">Pricing</a>
@@ -268,7 +269,7 @@ export default function Home() {
       <footer className="footer shell">
         <div className="brand"><span className="brandMark">S</span><span>SeekSignal</span></div>
         <span>Find. Fix. Prove your AI visibility.</span>
-        <div><a href="/experiment">The SeekSignal Experiment</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/login">Sign in</a><a href="/signup">Create account</a></div>
+        <div><a href="/insights">Buyer guides</a><a href="/experiment">The SeekSignal Experiment</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/login">Sign in</a><a href="/signup">Create account</a></div>
       </footer>
     </main>
   );
