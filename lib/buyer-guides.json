@@ -6,42 +6,293 @@
     "description": "Compare AI visibility audits before buying: the buyer questions, competitor evidence and practical fixes a useful report should include.",
     "answer": "A useful AI visibility audit separates website readiness from actual recommendation tests. It should show the exact buyer questions, answers, cited sources and competitors, then identify what to change and how to retest. A single percentage score is not enough.",
     "sections": [
-      {"heading":"Start with questions that could produce a sale","paragraphs":["A commercial electrician in Kent needs to know whether buyers searching for a contractor near their site can discover them, not whether the firm's name appears after it is typed into a chatbot. Write five real questions: local provider shortlist, service and location match, comparison, relevant accreditation, and typical booking process. Do not put your business name in the initial prompts.","Separate your brand-name test from your discovery test. The former checks whether a system describes you accurately; the latter checks whether it finds you without prompting. Both matter, but they answer different questions."]},
-      {"heading":"What a usable audit delivers","paragraphs":["Ask for a dated record of each question, engine, search mode, response and visible source link. Record mentions and citations separately: a recommendation can name your company without linking to it. Check cited pages yourself. Don't count a search bot's website visit as a recommendation or a sale.","The report should review at least two relevant competitors against the same questions and specify changes you can actually implement. A service page that never states its service area is a fix; telling you to 'increase authority' without an explanation is not. Google's own AI search guidance centres on useful, crawlable content rather than special AI markup."]},
-      {"heading":"How to compare paid audit proposals","paragraphs":["Before paying, ask which engines and questions are covered, whether results are repeatable, what evidence you receive, and whether implementation or retesting costs extra. Agree a clear test window: an answer changing tomorrow does not prove the audit was wrong, and a single positive result does not prove wider market visibility.","For a first diagnostic, prioritise website accessibility and commercial clarity. If that is sound, run comparable buyer questions and decide whether ongoing monitoring is justified."]},
-      {"heading":"Can an audit guarantee recommendations?","paragraphs":["No. ChatGPT search ranks using several signals, and crawl eligibility is not a guarantee of inclusion. A credible audit documents observed behaviour and helps prioritise changes, rather than promising a particular position."]}
+      {
+        "heading": "Start with questions that could produce a sale",
+        "paragraphs": [
+          "A commercial electrician in Kent needs to know whether buyers searching for a contractor near their site can discover them, not whether the firm's name appears after it is typed into a chatbot. Write five real questions: local provider shortlist, service and location match, comparison, relevant accreditation, and typical booking process. Do not put your business name in the initial prompts.",
+          "Separate your brand-name test from your discovery test. The former checks whether a system describes you accurately; the latter checks whether it finds you without prompting. Both matter, but they answer different questions."
+        ]
+      },
+      {
+        "heading": "What a usable audit delivers",
+        "paragraphs": [
+          "Ask for a dated record of each question, engine, search mode, response and visible source link. Record mentions and citations separately: a recommendation can name your company without linking to it. Check cited pages yourself. Don't count a search bot's website visit as a recommendation or a sale.",
+          "The report should review at least two relevant competitors against the same questions and specify changes you can actually implement. A service page that never states its service area is a fix; telling you to 'increase authority' without an explanation is not. Google's own AI search guidance centres on useful, crawlable content rather than special AI markup."
+        ]
+      },
+      {
+        "heading": "How to compare paid audit proposals",
+        "paragraphs": [
+          "Before paying, ask which engines and questions are covered, whether results are repeatable, what evidence you receive, and whether implementation or retesting costs extra. Agree a clear test window: an answer changing tomorrow does not prove the audit was wrong, and a single positive result does not prove wider market visibility.",
+          "For a first diagnostic, prioritise website accessibility and commercial clarity. If that is sound, run comparable buyer questions and decide whether ongoing monitoring is justified."
+        ]
+      },
+      {
+        "heading": "Can an audit guarantee recommendations?",
+        "paragraphs": [
+          "No. ChatGPT search ranks using several signals, and crawl eligibility is not a guarantee of inclusion. A credible audit documents observed behaviour and helps prioritise changes, rather than promising a particular position."
+        ]
+      }
     ],
-    "sources":[{"name":"OpenAI Help Centre: searching the web with ChatGPT","url":"https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"},{"name":"Google Search Central: optimising for generative AI features","url":"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"}],
-    "cta":"Start with SeekSignal's website readiness snapshot", "href":"/#scan"
+    "sources": [
+      {
+        "name": "OpenAI Help Centre: searching the web with ChatGPT",
+        "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+      },
+      {
+        "name": "Google Search Central: optimising for generative AI features",
+        "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+      }
+    ],
+    "cta": "Start with SeekSignal's website readiness snapshot",
+    "href": "/#scan"
   },
   {
-    "slug":"why-chatgpt-recommends-competitors-not-my-business",
-    "title":"Why does ChatGPT recommend my competitors but not my business?",
-    "keyword":"why ChatGPT recommends competitors not my business",
-    "description":"Diagnose competitor recommendations with five controlled buyer tests, source checks and a focused list of fixes.",
-    "answer":"A competitor may appear because its online information better matches the buyer’s specific location, service, qualifications or question, or because the search system retrieves different evidence. Run like-for-like buyer tests and inspect cited sources before spending money on content or backlinks.",
-    "sections":[
-      {"heading":"Collect evidence before rewriting your site","paragraphs":["Use a fresh search session, record the query, date, country or city, engine and whether web search was used. Repeat the question without your company name and without instructing the engine to recommend a particular company. A UK facilities manager might ask for firms supporting emergency lighting maintenance in Birmingham; a vague query about 'best suppliers' is hard to diagnose.","Record what the answer actually says about each business, which source supports it, and whether that source is the company’s own website, a trade body, a review or directory. Note the difference between a business being mentioned and being recommended as suitable."]},
-      {"heading":"Find the missing evidence","paragraphs":["Compare your public service pages against the buyer's criteria. Are actual locations served clearly listed? Is the work scope precise? Are any relevant credentials stated with enough detail to verify them? Is there a route for someone to request a quote? Correct inconsistent business names and obsolete contact details first.","Inspect publicly accessible pages used in competitor answers. The aim is not to copy them but to understand what questions they answer more directly. Add truthful examples of projects, eligibility, process and limitations. Independent corroboration can be useful when available; fabricated reviews or invented accreditations are not."]},
-      {"heading":"Prioritise visibility gaps by potential value","paragraphs":["Score each buyer question separately: does it match a service you genuinely deliver, can you serve the location, and does it signal a likely purchase? Fix a missing service page for a high-value genuine service ahead of a generic AI-generated blog. Make one change at a time where possible so the next test is interpretable.","Repeat the original questions in comparable conditions and record the source changes. If your brand appears once, treat it as an observation, not evidence of stable market share. Track real enquiries alongside visibility; referral clicks alone are not sales."]},
-      {"heading":"Does better SEO automatically fix ChatGPT visibility?","paragraphs":["No. Good searchable content is valuable, but different answer engines use their own retrieval and ranking systems. OpenAI explains that websites can allow its search crawler to make content eligible. Google describes AI Search as grounded in its underlying Search systems. Neither offers guaranteed recommendations."]}
+    "slug": "why-chatgpt-recommends-competitors-not-my-business",
+    "title": "Why does ChatGPT recommend my competitors but not my business?",
+    "keyword": "why ChatGPT recommends competitors not my business",
+    "description": "Diagnose competitor recommendations with five controlled buyer tests, source checks and a focused list of fixes.",
+    "answer": "A competitor may appear because its online information better matches the buyer’s specific location, service, qualifications or question, or because the search system retrieves different evidence. Run like-for-like buyer tests and inspect cited sources before spending money on content or backlinks.",
+    "sections": [
+      {
+        "heading": "Collect evidence before rewriting your site",
+        "paragraphs": [
+          "Use a fresh search session, record the query, date, country or city, engine and whether web search was used. Repeat the question without your company name and without instructing the engine to recommend a particular company. A UK facilities manager might ask for firms supporting emergency lighting maintenance in Birmingham; a vague query about 'best suppliers' is hard to diagnose.",
+          "Record what the answer actually says about each business, which source supports it, and whether that source is the company’s own website, a trade body, a review or directory. Note the difference between a business being mentioned and being recommended as suitable."
+        ]
+      },
+      {
+        "heading": "Find the missing evidence",
+        "paragraphs": [
+          "Compare your public service pages against the buyer's criteria. Are actual locations served clearly listed? Is the work scope precise? Are any relevant credentials stated with enough detail to verify them? Is there a route for someone to request a quote? Correct inconsistent business names and obsolete contact details first.",
+          "Inspect publicly accessible pages used in competitor answers. The aim is not to copy them but to understand what questions they answer more directly. Add truthful examples of projects, eligibility, process and limitations. Independent corroboration can be useful when available; fabricated reviews or invented accreditations are not."
+        ]
+      },
+      {
+        "heading": "Prioritise visibility gaps by potential value",
+        "paragraphs": [
+          "Score each buyer question separately: does it match a service you genuinely deliver, can you serve the location, and does it signal a likely purchase? Fix a missing service page for a high-value genuine service ahead of a generic AI-generated blog. Make one change at a time where possible so the next test is interpretable.",
+          "Repeat the original questions in comparable conditions and record the source changes. If your brand appears once, treat it as an observation, not evidence of stable market share. Track real enquiries alongside visibility; referral clicks alone are not sales."
+        ]
+      },
+      {
+        "heading": "Does better SEO automatically fix ChatGPT visibility?",
+        "paragraphs": [
+          "No. Good searchable content is valuable, but different answer engines use their own retrieval and ranking systems. OpenAI explains that websites can allow its search crawler to make content eligible. Google describes AI Search as grounded in its underlying Search systems. Neither offers guaranteed recommendations."
+        ]
+      }
     ],
-    "sources":[{"name":"OpenAI: ChatGPT web search and how websites become eligible","url":"https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"},{"name":"Google: attribution and factuality in generative AI Search","url":"https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"}],
-    "cta":"Check the website signals you can improve first","href":"/#scan"
+    "sources": [
+      {
+        "name": "OpenAI: ChatGPT web search and how websites become eligible",
+        "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+      },
+      {
+        "name": "Google: attribution and factuality in generative AI Search",
+        "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality"
+      }
+    ],
+    "cta": "Check the website signals you can improve first",
+    "href": "/#scan"
   },
   {
-    "slug":"ai-search-visibility-monitoring-worth-paying-for",
-    "title":"Is AI search visibility monitoring worth paying for?",
-    "keyword":"AI search visibility monitoring cost",
-    "description":"Decide whether a free website scan, one-off research or recurring AI monitoring is right for your service business.",
-    "answer":"A paid monitoring tool is most useful when AI discovery could influence a meaningful buyer shortlist and you can act on the findings. Start with a free technical diagnostic, test commercial questions with an auditable baseline, and only pay monthly if repeated comparison helps you make decisions.",
-    "sections":[
-      {"heading":"What each type of check tells you","paragraphs":["A website scan identifies technical and content signals, such as visible service descriptions and accessible pages. It cannot establish whether an AI answer recommends your business. A one-off buyer-question test records what specific answers looked like at a particular time. Recurring monitoring repeats those tests and helps identify changes.","The right purchase depends on the decision you need to make. If your site has no clear contact route or service page, fix that before buying a larger report. If you have implemented changes and want to see whether they affect the answer shortlist, monitoring becomes more useful."]},
-      {"heading":"Ask for these details before paying monthly","paragraphs":["Confirm what counts as a test, which engines and search modes are included, how many questions can be repeated, how competitors are recorded, whether evidence is exportable and what the cancellation terms are. Ask how variability is handled; refreshes with different geography or wording are not a clean comparison.","Define a baseline of buyer questions, the same relevant competitors, and the period you plan to retest. Require readable evidence, not just a chart. Google's AI optimisation guidance notes that special markup isn't required for its AI Search, and stresses content quality and crawlability."]},
-      {"heading":"Measure commercial value realistically","paragraphs":["Imagine a firm that spends £200 on monitoring and changes during a trial. If one additional won job produces £300 contribution after direct work costs, the trial would cover its cost in that illustrative scenario. This is break-even arithmetic, not a prediction or attribution claim.","Measure actual enquiries and booked work in your own records. AI referral visits can sometimes be recognised in analytics, but a visitor might have used several channels before contacting you. Ask what the buyer searched for and record the source when known. Do not count an unverified appearance as earned revenue."]},
-      {"heading":"When should I stop monitoring?","paragraphs":["Stop or reduce spend if the questions don't represent buyers you can serve, you cannot act on findings, or reports are not reproducible enough to inform decisions. Useful monitoring should produce a practical next step, not a subscription you keep because a score moves."]}
+    "slug": "ai-search-visibility-monitoring-worth-paying-for",
+    "title": "Is AI search visibility monitoring worth paying for?",
+    "keyword": "AI search visibility monitoring cost",
+    "description": "Decide whether a free website scan, one-off research or recurring AI monitoring is right for your service business.",
+    "answer": "A paid monitoring tool is most useful when AI discovery could influence a meaningful buyer shortlist and you can act on the findings. Start with a free technical diagnostic, test commercial questions with an auditable baseline, and only pay monthly if repeated comparison helps you make decisions.",
+    "sections": [
+      {
+        "heading": "What each type of check tells you",
+        "paragraphs": [
+          "A website scan identifies technical and content signals, such as visible service descriptions and accessible pages. It cannot establish whether an AI answer recommends your business. A one-off buyer-question test records what specific answers looked like at a particular time. Recurring monitoring repeats those tests and helps identify changes.",
+          "The right purchase depends on the decision you need to make. If your site has no clear contact route or service page, fix that before buying a larger report. If you have implemented changes and want to see whether they affect the answer shortlist, monitoring becomes more useful."
+        ]
+      },
+      {
+        "heading": "Ask for these details before paying monthly",
+        "paragraphs": [
+          "Confirm what counts as a test, which engines and search modes are included, how many questions can be repeated, how competitors are recorded, whether evidence is exportable and what the cancellation terms are. Ask how variability is handled; refreshes with different geography or wording are not a clean comparison.",
+          "Define a baseline of buyer questions, the same relevant competitors, and the period you plan to retest. Require readable evidence, not just a chart. Google's AI optimisation guidance notes that special markup isn't required for its AI Search, and stresses content quality and crawlability."
+        ]
+      },
+      {
+        "heading": "Measure commercial value realistically",
+        "paragraphs": [
+          "Imagine a firm that spends £200 on monitoring and changes during a trial. If one additional won job produces £300 contribution after direct work costs, the trial would cover its cost in that illustrative scenario. This is break-even arithmetic, not a prediction or attribution claim.",
+          "Measure actual enquiries and booked work in your own records. AI referral visits can sometimes be recognised in analytics, but a visitor might have used several channels before contacting you. Ask what the buyer searched for and record the source when known. Do not count an unverified appearance as earned revenue."
+        ]
+      },
+      {
+        "heading": "When should I stop monitoring?",
+        "paragraphs": [
+          "Stop or reduce spend if the questions don't represent buyers you can serve, you cannot act on findings, or reports are not reproducible enough to inform decisions. Useful monitoring should produce a practical next step, not a subscription you keep because a score moves."
+        ]
+      }
     ],
-    "sources":[{"name":"Google Search Central: generative AI Search optimisation","url":"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"},{"name":"OpenAI Help Centre: how ChatGPT searches and ranks sources","url":"https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"}],
-    "cta":"Compare your current readiness with a free diagnostic","href":"/#scan"
+    "sources": [
+      {
+        "name": "Google Search Central: generative AI Search optimisation",
+        "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+      },
+      {
+        "name": "OpenAI Help Centre: how ChatGPT searches and ranks sources",
+        "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+      }
+    ],
+    "cta": "Compare your current readiness with a free diagnostic",
+    "href": "/#scan"
+  },
+  {
+    "slug": "ai-search-website-crawlability-check",
+    "title": "Is your service website crawlable enough for AI search?",
+    "keyword": "AI search crawlability website audit",
+    "description": "Check whether a service website can be accessed and indexed before paying for AI visibility improvements.",
+    "answer": "Start by checking a handful of commercially important pages rather than relying on a domain-wide score. A page should be publicly accessible, have its own meaningful content and be eligible for the relevant crawler. That establishes technical readiness, not proof that an AI assistant will recommend the business.",
+    "sections": [
+      {
+        "heading": "Select a small sample of pages",
+        "paragraphs": [
+          "For a facilities services business, pick the homepage, the main service page, one genuine location page, the contact or quotation route and a relevant case study. List each URL with the commercial question it answers. If two URLs offer almost identical information, clarify which is the primary page before commissioning new content.",
+          "Open each URL in a signed-out browser. Confirm the intended page loads without a registration barrier, that the service and coverage details are visible as readable text, and that a buyer can reach the next step. Check mobile as well as desktop. Leave private customer and staff areas protected; public crawlability does not mean exposing private records."
+        ]
+      },
+      {
+        "heading": "Distinguish access, indexing and recommendations",
+        "paragraphs": [
+          "In Google Search Console, if you have owner access, inspect the chosen URLs and compare the indexed and live tests. Check the final redirect destination and whether Google reports a block, a noindex instruction or a different canonical. A noindex instruction and a robots exclusion do different things; Google must be able to access a noindex instruction to see it.",
+          "Use the relevant search engine's own documentation for crawler rules. OpenAI's ChatGPT search guidance explains that websites can make pages accessible to its search crawler, but there is no guarantee of a particular rank or appearance. Don't pay for an audit that treats access alone as a confirmed recommendation."
+        ]
+      },
+      {
+        "heading": "Decide what to fix",
+        "paragraphs": [
+          "Imagine the home page works, but the only page explaining emergency lighting servicing redirects to a login screen. Fixing that public entry point may be more useful than writing ten additional blogs. Have the developer check the intended public route, robot directives and canonical configuration before changing anything.",
+          "For the audit handover, ask for URL, observed status, intended behaviour, problem, fix owner and retest date. Recheck the same sample after deployment. If pages are accessible and index eligible but still absent from buyer answers, move on to content and relevance tests instead of repeatedly changing crawler settings."
+        ]
+      },
+      {
+        "heading": "What result justifies further spend?",
+        "paragraphs": [
+          "Only buy a broader technical review if important pages have unresolved issues or a sample suggests a systemic problem. SeekSignal's free snapshot is a starting point for observable signals. It does not replace the owner's Search Console evidence or an actual buyer-question experiment."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Google Search Central: block indexing with noindex",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+      },
+      {
+        "name": "Google Search Central: requesting a recrawl",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl"
+      },
+      {
+        "name": "OpenAI Help Centre: ChatGPT search eligibility",
+        "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+      }
+    ],
+    "cta": "Check your public website readiness",
+    "href": "/#scan"
+  },
+  {
+    "slug": "service-area-pages-ai-search-local-business",
+    "title": "Should a local service business create location pages for AI discovery?",
+    "keyword": "service area pages for AI search",
+    "description": "Choose which areas deserve service pages and verify truthful evidence before investing in local-search content.",
+    "answer": "Build location pages only where you actually serve buyers and have information that helps them choose you. One useful service-area page can be better than many near-identical town pages. The objective is to give a buyer evidence of coverage, scope and how to request work, not to guarantee an AI citation.",
+    "sections": [
+      {
+        "heading": "Map genuine coverage",
+        "paragraphs": [
+          "Start with a list of services and the places your team can realistically reach. For each combination, note travel constraints, service type, existing evidence and what a buyer needs to know before requesting a quote. A business that installs systems in Ipswich but only services systems in Colchester should describe those as different offers.",
+          "Compare your website with your verified Google Business Profile, where applicable. Google's official rules distinguish businesses customers visit from businesses that travel to customers. Use actual service areas and hide an address where customers do not visit. Do not create pretend offices or multiple local listings merely to appear in more searches."
+        ]
+      },
+      {
+        "heading": "What earns a separate page?",
+        "paragraphs": [
+          "For each candidate page, ask whether the locality changes the buying decision. Examples include site access, service coverage, response limitations or completed projects you can accurately describe. A page that only swaps a town name in the same paragraph provides little practical value. Consolidate overlapping areas into a clearly organised coverage page until there is enough distinct information to justify pages.",
+          "A page could explain which fire safety tasks a specialist coordination business can source, the geographical area it covers, what details are needed for a scope, and whether customers can submit a report. Do not imply the business directly performs regulated work or claim accreditation unless the claim is true and independently verifiable. An anonymised example must be labelled when it is not actual customer evidence."
+        ]
+      },
+      {
+        "heading": "Use a page brief before paying a writer",
+        "paragraphs": [
+          "Provide the actual service, geography, audience, questions, relevant supporting facts, verified CTA and internal link. Ask the writer to answer five buying questions: what can be arranged, where, for whom, what is excluded and what the next step costs or involves. If a price is unknown, explain how quotes are scoped rather than fabricating a typical price.",
+          "Publish one strong page first. Check that it can be linked from your service or area navigation, loads correctly, and has a working request route. Test a genuine query for that service and area. Record the exact answer and source links, then compare changes later under comparable conditions."
+        ]
+      },
+      {
+        "heading": "How many pages should you buy?",
+        "paragraphs": [
+          "There is no magic count. Start with the service and place combination that already has the strongest genuine business case. Invest in the next page only if it serves a distinct decision or adds useful local information. The same crawlable, truthful content supports both human evaluation and search eligibility."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Google Business Profile: service business overview",
+        "url": "https://support.google.com/business/answer/10514743"
+      },
+      {
+        "name": "Google Business Profile: representing a business",
+        "url": "https://support.google.com/business/answer/3038177"
+      },
+      {
+        "name": "Google Search Central: AI search optimisation",
+        "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+      }
+    ],
+    "cta": "Check signals on your existing service pages",
+    "href": "/#scan"
+  },
+  {
+    "slug": "track-ai-search-referral-enquiries",
+    "title": "How can I tell whether AI search is generating enquiries?",
+    "keyword": "track AI search referrals and enquiries",
+    "description": "Build a practical attribution baseline before investing in AI visibility tools or claiming revenue from recommendations.",
+    "answer": "Separate measured answer visibility, identifiable website visits, genuine enquiries and booked revenue. They are four different events. An analytics source label cannot prove that AI caused a customer to buy; combining available attribution with customer records gives a more useful baseline.",
+    "sections": [
+      {
+        "heading": "Set up a baseline without inventing attribution",
+        "paragraphs": [
+          "Record which buyer questions you test, the engine, answer, date, and any supporting links. Alongside that, record visits from identifiable source domains in your existing analytics, if available. Some AI-assisted buyers may visit a site directly or search elsewhere after reading an answer, so a low recorded referral count is not the same as no influence.",
+          "In GA4, the Traffic acquisition report can show the session source and medium; pair it with a landing-page dimension to see which pages visitors first reached. Keep this distinct from first-user acquisition, which refers to a different point in the customer's journey. Use only data available under your current consent and privacy setup."
+        ]
+      },
+      {
+        "heading": "Connect the visit to a real commercial outcome",
+        "paragraphs": [
+          "In your current CRM or enquiry tracker, retain actual enquiries, verified qualified enquiries, quotes, jobs won and cash received. Include a voluntary source field such as 'How did you hear about us?' when this is appropriate. Never force a guessed source, infer an AI recommendation from an unidentified visitor, or count an internal test as an enquiry.",
+          "For example, over an illustrative month a firm sees twelve identifiable AI referral visits, three customer-mentioned AI discoveries and two booked jobs from those customer enquiries. Keep these measures as separate columns: referral visits may overlap with self-reported discovery. If the business can link one customer's report to their actual won job, record it as reported influence, not automatically as the sole cause. The numbers are hypothetical, not SeekSignal customer results."
+        ]
+      },
+      {
+        "heading": "Use the data to make a purchase decision",
+        "paragraphs": [
+          "Compare the value of one measurable improvement against its cost. Suppose an audit and website changes cost £150 in a trial; if an additional genuinely acquired job produces £250 contribution after its direct costs, the arithmetic suggests potential payback. But the job must actually be won, delivered and paid for before treating revenue as realised, and you need evidence before attributing it to the audit.",
+          "Talk to enquiry handlers about the questions customers ask and places they mention. Keep this qualitative information separate from web metrics. A monitoring provider should help you form a testable next action and agree when to stop, not just show rising traffic from a source filter."
+        ]
+      },
+      {
+        "heading": "Do you need a paid attribution platform?",
+        "paragraphs": [
+          "Often not at the start. Use your existing analytics and enquiry records, if operational, and a small dated test sheet. A specialist platform may be worthwhile later if you have sufficient traffic, repeatable buyer-question testing and a decision that the additional reporting can improve. Start with a website snapshot rather than buying tooling before you have verified the baseline."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Google Analytics: traffic acquisition report",
+        "url": "https://support.google.com/analytics/answer/12923437"
+      },
+      {
+        "name": "Google Analytics: traffic source dimensions",
+        "url": "https://support.google.com/analytics/answer/15612152"
+      }
+    ],
+    "cta": "Start by checking your site's observable readiness",
+    "href": "/#scan"
   }
 ]
