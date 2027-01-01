@@ -6,7 +6,7 @@
     "fg": "#f7faf6",
     "accent": "#c7fa71"
   },
-  "positioning": "Find, fix and verify discoverability in AI search; website readiness and actual AI recommendations are different measures.",
+  "positioning": "Find out what AI can understand about your website and where your visibility could improve.",
   "segments": [
     {
       "slug": "fire-safety",
@@ -16,7 +16,7 @@
       "pain": "When property managers compare fire risk assessment or fire door firms, buyers may never discover their firm.",
       "buyer_query": "Which firms carry out commercial fire door inspections in Suffolk?",
       "hook": "Could AI buyers find your fire safety firm?",
-      "workflow": "Run free website readiness check; identify observable trust/schema/CTA gaps; separately validate actual AI answers before measuring recommendations.",
+      "workflow": "Scan your website to identify gaps in service information and trust signals. Test real buyer questions separately to see whether your business appears in AI answers.",
       "cta": "Run a free website scan",
       "cta_path": "/#scan",
       "video": "seeksignal-walkthrough-landscape.mp4",
@@ -30,7 +30,7 @@
       "pain": "Local buyers ask for shortlists by location/job type; generic pages provide weak evidence of capability.",
       "buyer_query": "Who services commercial boiler systems near Cambridge?",
       "hook": "You win work locally. Does AI understand where?",
-      "workflow": "Scan service site for geography, company identity and commercial signals; improve pages; validate buyer questions separately.",
+      "workflow": "Check whether your website clearly explains your services, locations and business details. Test local buyer questions separately.",
       "cta": "Run a free website scan",
       "cta_path": "/#scan",
       "ad_text": "Make your service, locations and proof easier to interpret. Find website readiness gaps before paying for another campaign."
@@ -43,7 +43,7 @@
       "pain": "Prospects compare specialist practices through buyer questions but credentials and niches may be hard to interpret.",
       "buyer_query": "What should a UK software startup look for in an accountant?",
       "hook": "Your expertise deserves to be easy to discover.",
-      "workflow": "Review entity clarity, visible qualifications and question coverage; validate AI answer inclusion with dated tests rather than assuming ranking.",
+      "workflow": "Check how clearly your website explains your expertise, qualifications and specialist services. Test relevant buyer questions separately.",
       "cta": "Run a free website scan",
       "cta_path": "/#scan",
       "ad_text": "Find gaps in the website signals that help AI systems interpret your practice. Start with a free scan; recommendations aren't guaranteed."
@@ -56,7 +56,7 @@
       "pain": "Buyers compare products conversationally; vague positioning and missing answers make your offer difficult to retrieve confidently.",
       "buyer_query": "What software helps multi-site retailers manage customer retention?",
       "hook": "When buyers compare software, where do you appear?",
-      "workflow": "Check positioning, structured data and product questions; improve evidence; test relevant questions across AI tools once verified access is available.",
+      "workflow": "Check how clearly your website explains your product, use cases and supporting information. Test AI buyer questions separately.",
       "cta": "Run a free website scan",
       "cta_path": "/#scan",
       "ad_text": "Before changing your SEO or buying more traffic, check what your website actually communicates to AI retrieval systems. Free readiness scan."
