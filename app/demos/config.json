@@ -1,0 +1,65 @@
+{
+  "brand": "SeekSignal",
+  "domain": "https://seek-signal.com",
+  "theme": {
+    "bg": "#0c1613",
+    "fg": "#f7faf6",
+    "accent": "#c7fa71"
+  },
+  "positioning": "Find, fix and verify discoverability in AI search; website readiness and actual AI recommendations are different measures.",
+  "segments": [
+    {
+      "slug": "fire-safety",
+      "segment": "Fire safety & facilities",
+      "buyer": "Owner, commercial director or marketing lead at UK fire safety/facilities contractor",
+      "qualification": "Commercial service pages; recurring high-value jobs; target areas; distinguish from leads marketplace.",
+      "pain": "When property managers compare fire risk assessment or fire door firms, buyers may never discover their firm.",
+      "buyer_query": "Which firms carry out commercial fire door inspections in Suffolk?",
+      "hook": "Could AI buyers find your fire safety firm?",
+      "workflow": "Run free website readiness check; identify observable trust/schema/CTA gaps; separately validate actual AI answers before measuring recommendations.",
+      "cta": "Run a free website scan",
+      "cta_path": "/#scan",
+      "video": "seeksignal-walkthrough.mp4",
+      "ad_text": "When a property manager researches fire-safety contractors, what information can AI retrieval systems understand about your business? Start with a free website readiness scan. No card required."
+    },
+    {
+      "slug": "commercial-services",
+      "segment": "Commercial trades & maintenance",
+      "buyer": "Managing director or marketing lead of 5\u201350-person installation or maintenance company",
+      "qualification": "Multiple service/location pages, established site, high-value quotes, no visibility baseline.",
+      "pain": "Local buyers ask for shortlists by location/job type; generic pages provide weak evidence of capability.",
+      "buyer_query": "Who services commercial boiler systems near Cambridge?",
+      "hook": "You win work locally. Does AI understand where?",
+      "workflow": "Scan service site for geography, company identity and commercial signals; improve pages; validate buyer questions separately.",
+      "cta": "Run a free website scan",
+      "cta_path": "/#scan",
+      "ad_text": "Make your service, locations and proof easier to interpret. Find website readiness gaps before paying for another campaign."
+    },
+    {
+      "slug": "accountancy",
+      "segment": "Accountancy & advisory",
+      "buyer": "Practice partner or business-development manager of a UK specialist practice",
+      "qualification": "Specialisms, public service pages and website enquiries; no claim of regulated advice ranking.",
+      "pain": "Prospects compare specialist practices through buyer questions but credentials and niches may be hard to interpret.",
+      "buyer_query": "What should a UK software startup look for in an accountant?",
+      "hook": "Your expertise deserves to be easy to discover.",
+      "workflow": "Review entity clarity, visible qualifications and question coverage; validate AI answer inclusion with dated tests rather than assuming ranking.",
+      "cta": "Run a free website scan",
+      "cta_path": "/#scan",
+      "ad_text": "Find gaps in the website signals that help AI systems interpret your practice. Start with a free scan; recommendations aren't guaranteed."
+    },
+    {
+      "slug": "b2b-software",
+      "segment": "B2B software & platforms",
+      "buyer": "Founder, growth lead or product marketing manager at early-stage B2B SaaS",
+      "qualification": "Defined use cases, alternatives, active product website; no prelaunch-only teams.",
+      "pain": "Buyers compare products conversationally; vague positioning and missing answers make your offer difficult to retrieve confidently.",
+      "buyer_query": "What software helps multi-site retailers manage customer retention?",
+      "hook": "When buyers compare software, where do you appear?",
+      "workflow": "Check positioning, structured data and product questions; improve evidence; test relevant questions across AI tools once verified access is available.",
+      "cta": "Run a free website scan",
+      "cta_path": "/#scan",
+      "ad_text": "Before changing your SEO or buying more traffic, check what your website actually communicates to AI retrieval systems. Free readiness scan."
+    }
+  ]
+}
