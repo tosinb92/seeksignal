@@ -1,0 +1,23 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {createCommerce} from '../lib/search-check/commerce.mjs';
+const fixed=1700000000,claim='a'.repeat(64),other='b'.repeat(64),member='aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee';
+function mock(product,change={},args={}){let created,posted;const prefix=product==='merit'?'MERIT':'SEEKCHECK';let env={[prefix+'_PAID_ENABLED']:'true',[prefix+'_STRIPE_ACCOUNT_ID']:'acct_example',[prefix+'_STRIPE_SECRET_KEY']:'sk_test_mock',[prefix+'_STRIPE_MODE']:'test',...args.env};
+const fetcher=async (url,init={})=>{let path=new URL(url).pathname;
+ if(path==='/v1/account')return Response.json({id:args.wrongAccount?'acct_wrong':'acct_example',charges_enabled:true});
+ if(path==='/v1/checkout/sessions'&&init.method==='POST'){posted=init.body;created={id:'cs_test_FAKE123',url:'https://checkout.stripe.com/mock',mode:'payment',status:'complete',payment_status:'paid',currency:'gbp',amount_total:product==='merit'?900:7900,livemode:false,created:fixed,client_reference_id:posted.get('client_reference_id'),metadata:{brand:product==='merit'?'meritsplit':'seeksignal',sku:product==='merit'?'deal-split-pack-v1':'ai-search-check-v1',domain:posted.get('metadata[domain]'),member_id:posted.get('metadata[member_id]')},...change};return Response.json(created);}
+ if(path==='/v1/checkout/sessions')return Response.json({data:[created],has_more:false});
+ if(path==='/v1/checkout/sessions/cs_test_FAKE123'){if(init.method==='POST'){created.metadata.delivery_status=init.body.get('metadata[delivery_status]');created.metadata.delivery_reference=init.body.get('metadata[delivery_reference]');}return Response.json(created);}
+ return new Response('unknown route',{status:404});};
+ return {c:createCommerce({product,env,fetcher,now:()=>fixed}),posted:()=>posted};}
+for(const product of ['merit','seek']){
+const origin='http://localhost:8787';const details={origin,claim,memberId:product==='seek'?member:'',domain:product==='seek'?'https://example.com':''};
+test(product+' checkout stores correct price and returns exact paid receipt',async()=>{const {c,posted}=mock(product);const a=await c.open(details);assert.equal(posted().get('line_items[0][price_data][unit_amount]'),product==='merit'?'900':'7900');assert.equal(posted().get('mode'),'payment');const r=await c.receipt({id:a.id,claim,memberId:details.memberId});assert.equal(r.paid,true);assert.equal(r.status,product==='merit'?'ready_to_download':'paid_pending_review');if(product==='seek')assert.equal((await c.listPaid()).orders.length,1);});
+for(const [name,change] of Object.entries({unpaid:{payment_status:'unpaid'},wrongAmount:{amount_total:1},wrongCurrency:{currency:'usd'},wrongMode:{mode:'subscription'},wrongLive:{livemode:true},wrongProduct:{metadata:{brand:'other',sku:'other'}},incomplete:{status:'open'}}))test(product+' rejects '+name,async()=>{let {c}=mock(product,change);let a=await c.open(details);await assert.rejects(()=>c.receipt({id:a.id,claim,memberId:details.memberId}));});
+test(product+' rejects wrong browser claim',async()=>{let {c}=mock(product);let a=await c.open(details);await assert.rejects(()=>c.receipt({id:a.id,claim:other,memberId:details.memberId}));});
+test(product+' rejects foreign origin',async()=>{let {c}=mock(product);await assert.rejects(()=>c.open({...details,origin:'https://evil.example'}));});
+test(product+' remains disabled by default',async()=>{let {c}=mock(product,{}, {env:{[(product==='merit'?'MERIT':'SEEKCHECK')+'_PAID_ENABLED']:'false'}});await assert.rejects(()=>c.open(details));});
+test(product+' rejects wrong connected merchant',async()=>{let {c}=mock(product,{}, {wrongAccount:true});await assert.rejects(()=>c.open(details));});
+}
+test('Merit expires old download',async()=>{let {c}=mock('merit',{created:fixed-86401});let a=await c.open({origin:'http://localhost:8787',claim});await assert.rejects(()=>c.receipt({id:a.id,claim}));});
+test('Seek cross-account receipt denied',async()=>{let {c}=mock('seek');let a=await c.open({origin:'http://localhost:8787',claim,memberId:member,domain:'https://example.com'});await assert.rejects(()=>c.receipt({id:a.id,claim,memberId:'00000000-0000-0000-0000-000000000000'}));});
+
+test('Seek fulfilment requires delivery evidence and preserves paid order',async()=>{let {c}=mock('seek');let a=await c.open({origin:'http://localhost:8787',claim,memberId:member,domain:'https://example.com'});await assert.rejects(()=>c.markFulfilled(a.id,'bad'));assert.equal((await c.markFulfilled(a.id,'message-verified-123')).status,'fulfilled');assert.equal((await c.listPaid()).orders[0].status,'fulfilled');assert.equal((await c.receipt({id:a.id,claim,memberId:member})).status,'fulfilled');});

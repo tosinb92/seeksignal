@@ -1,0 +1,5 @@
+import Link from 'next/link';
+import { getSessionUser } from '../../../lib/auth/session';
+import { paidEnabled } from '../../../lib/search-check/server';
+export const metadata={title:'AI Search Check | SeekSignal',robots:{index:false,follow:false}};
+export default async function Purchase(){if(!paidEnabled())return <main className="shell"><h1>Purchases unavailable</h1><Link href="/#scan">Run a free website scan →</Link></main>;const user=await getSessionUser();return <main className="shell"><h1>AI Search Check · £79 one-off</h1><p>Two AI tools, five agreed buyer questions, two competitors, dated evidence and three practical recommendations. Delivered within two working days after the agreed scope is confirmed.</p>{user?<form action="/api/search-check/checkout" method="post"><label>Business website <input required type="url" name="website" maxLength={220} placeholder="https://yourbusiness.co.uk"/></label> <button type="submit">Continue to secure checkout</button></form>:<Link href="/login">Sign in to continue →</Link>}</main>}
