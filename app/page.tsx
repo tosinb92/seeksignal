@@ -113,9 +113,9 @@ export default function Home() {
         <div className="shell">
           <div className={demoStyles.homeDemoGrid}>
             <div className={demoStyles.homeDemoCopy}>
-              <span className={demoStyles.demoKicker}>WATCH THE FREE WEBSITE CHECK</span>
+              <span className={demoStyles.demoKicker}>WATCH THE FREE WEBSITE CHECK · EXAMPLE SCAN</span>
               <h2 id="home-demo-title">See how your website readiness check works.</h2>
-              <p>Follow a fictional commercial fire safety business from website input to an evidence-based readiness report. The example score comes from the real scanner, not a customer result or a predicted AI ranking.</p>
+              <p>See how a website scan reveals what could improve your business’s visibility in AI search.</p>
             </div>
             <video className={demoStyles.homeDemoVideo} controls playsInline preload="metadata" poster="/demo-assets/fire-safety-landscape.png" aria-label="SeekSignal website readiness scanner demonstration">
               <source src="/demo-assets/seeksignal-walkthrough-landscape.mp4" type="video/mp4" />
