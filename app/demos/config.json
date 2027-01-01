@@ -19,7 +19,7 @@
       "workflow": "Run free website readiness check; identify observable trust/schema/CTA gaps; separately validate actual AI answers before measuring recommendations.",
       "cta": "Run a free website scan",
       "cta_path": "/#scan",
-      "video": "seeksignal-walkthrough.mp4",
+      "video": "seeksignal-walkthrough-landscape.mp4",
       "ad_text": "When a property manager researches fire-safety contractors, what information can AI retrieval systems understand about your business? Start with a free website readiness scan. No card required."
     },
     {
