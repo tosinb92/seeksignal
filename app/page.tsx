@@ -3,6 +3,7 @@ import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
 import LeadGate from "../components/LeadGate";
 import { trackEvent } from "../lib/analytics/client";
+import demoStyles from "./demos/demos.module.css";
 
 export default function Home() {
   const router = useRouter();
@@ -105,6 +106,25 @@ export default function Home() {
         <div className="shell trustInner">
           <span>Built for the AI discovery shift</span>
           <div><b>ChatGPT</b><b>Gemini</b><b>Perplexity</b><b>Claude</b><b>Search</b></div>
+        </div>
+      </section>
+
+      <section className={demoStyles.homeDemo} aria-labelledby="home-demo-title">
+        <div className="shell">
+          <div className={demoStyles.homeDemoGrid}>
+            <div className={demoStyles.homeDemoCopy}>
+              <span className={demoStyles.demoKicker}>WATCH THE FREE WEBSITE CHECK</span>
+              <h2 id="home-demo-title">See how your website readiness check works.</h2>
+              <p>Follow a fictional commercial fire safety business from website input to an evidence-based readiness report. The example score comes from the real scanner, not a customer result or a predicted AI ranking.</p>
+              <a className={demoStyles.demoButton} href="#scan">Analyse my website →</a>
+              <a className={demoStyles.homeDemoLink} href="/demos">Explore industry demos →</a>
+            </div>
+            <video className={demoStyles.homeDemoVideo} controls playsInline preload="metadata" poster="/demo-assets/fire-safety.png" aria-label="SeekSignal website readiness scanner demonstration">
+              <source src="/demo-assets/seeksignal-walkthrough.mp4" type="video/mp4" />
+              <track kind="captions" src="/demo-assets/fire-safety.vtt" srcLang="en" label="English" default />
+              <p>Video playback is unavailable. <a href="/demos/fire-safety">View the walkthrough.</a></p>
+            </video>
+          </div>
         </div>
       </section>
 
